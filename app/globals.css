@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-brand-bg text-brand-ink;
+}
+
+a {
+  @apply transition-colors;
+}
+
+input,
+textarea,
+select {
+  @apply w-full rounded-2xl border border-brand-gold/20 bg-white px-4 py-3 text-sm outline-none ring-0 transition focus:border-brand-gold;
+}
+
+button {
+  @apply transition;
+}
+
+.container-shell {
+  @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.section-space {
+  @apply py-12 md:py-16;
+}
+
+.card-surface {
+  @apply rounded-3xl bg-white shadow-soft;
+}
+
+.gold-button {
+  @apply inline-flex items-center justify-center rounded-full bg-brand-gold px-5 py-3 text-sm font-medium text-white hover:opacity-90;
+}
+
+.secondary-button {
+  @apply inline-flex items-center justify-center rounded-full border border-brand-ink/15 px-5 py-3 text-sm font-medium text-brand-ink hover:bg-black/5;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-full border border-brand-gold/25 bg-brand-sand px-3 py-1 text-xs font-medium text-brand-ink;
+}

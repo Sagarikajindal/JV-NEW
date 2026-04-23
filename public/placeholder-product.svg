@@ -1,0 +1,6 @@
+<svg width="400" height="500" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="500" rx="32" fill="#EEE2CF"/>
+<path d="M200 180C231.48 180 257 154.48 257 123C257 91.5198 231.48 66 200 66C168.52 66 143 91.5198 143 123C143 154.48 168.52 180 200 180Z" fill="#B98D39" fill-opacity="0.25"/>
+<path d="M95 393C95 329.487 146.487 278 210 278H190C253.513 278 305 329.487 305 393V414H95V393Z" fill="#B98D39" fill-opacity="0.25"/>
+<text x="50%" y="455" dominant-baseline="middle" text-anchor="middle" fill="#24180F" fill-opacity="0.55" font-size="24" font-family="Arial, sans-serif">No image uploaded</text>
+</svg>
